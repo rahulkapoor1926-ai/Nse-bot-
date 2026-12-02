@@ -1,0 +1,222 @@
+{
+  "atm_strike": 25650.0,
+  "contracts": [
+    {
+      "close": 198.8,
+      "expiry": "2026-12-08",
+      "high": 329.15,
+      "lot_size": 65.0,
+      "low": 174.0,
+      "moneyness": "ATM",
+      "oi": 2924935.0,
+      "oi_change": 2821520.0,
+      "open": 329.15,
+      "option_type": "CE",
+      "premium_per_lot": 12922.0,
+      "settle": 198.8,
+      "strike": 25650.0,
+      "symbol": "NIFTY26D0825650CE",
+      "traded_today": true,
+      "trades": 936234.0,
+      "underlying": 25670.0,
+      "volume": 1398219.0
+    },
+    {
+      "close": 224.3,
+      "expiry": "2026-12-08",
+      "high": 372.15,
+      "lot_size": 65.0,
+      "low": 196.0,
+      "moneyness": "ITM",
+      "oi": 3732690.0,
+      "oi_change": 3284450.0,
+      "open": 372.15,
+      "option_type": "CE",
+      "premium_per_lot": 14579.5,
+      "settle": 224.3,
+      "strike": 25600.0,
+      "symbol": "NIFTY26D0825600CE",
+      "traded_today": true,
+      "trades": 1297512.0,
+      "underlying": 25670.0,
+      "volume": 2072974.0
+    },
+    {
+      "close": 251.95,
+      "expiry": "2026-12-08",
+      "high": 420.6,
+      "lot_size": 65.0,
+      "low": 220.7,
+      "moneyness": "ITM",
+      "oi": 626730.0,
+      "oi_change": 579020.0,
+      "open": 420.6,
+      "option_type": "CE",
+      "premium_per_lot": 16376.75,
+      "settle": 251.95,
+      "strike": 25550.0,
+      "symbol": "NIFTY26D0825550CE",
+      "traded_today": true,
+      "trades": 366375.0,
+      "underlying": 25670.0,
+      "volume": 534184.0
+    },
+    {
+      "close": 196.85,
+      "expiry": "2026-12-08",
+      "high": 264.55,
+      "lot_size": 65.0,
+      "low": 115.45,
+      "moneyness": "ATM",
+      "oi": 1792960.0,
+      "oi_change": 901680.0,
+      "open": 115.45,
+      "option_type": "PE",
+      "premium_per_lot": 12795.25,
+      "settle": 196.85,
+      "strike": 25650.0,
+      "symbol": "NIFTY26D0825650PE",
+      "traded_today": true,
+      "trades": 1170038.0,
+      "underlying": 25670.0,
+      "volume": 1720045.0
+    },
+    {
+      "close": 223.3,
+      "expiry": "2026-12-08",
+      "high": 293.7,
+      "lot_size": 65.0,
+      "low": 132.75,
+      "moneyness": "ITM",
+      "oi": 5682820.0,
+      "oi_change": 2811055.0,
+      "open": 132.75,
+      "option_type": "PE",
+      "premium_per_lot": 14514.5,
+      "settle": 223.3,
+      "strike": 25700.0,
+      "symbol": "NIFTY26D0825700PE",
+      "traded_today": true,
+      "trades": 1238554.0,
+      "underlying": 25670.0,
+      "volume": 1974443.0
+    },
+    {
+      "close": 251.2,
+      "expiry": "2026-12-08",
+      "high": 324.7,
+      "lot_size": 65.0,
+      "low": 151.1,
+      "moneyness": "ITM",
+      "oi": 716040.0,
+      "oi_change": -60515.0,
+      "open": 151.1,
+      "option_type": "PE",
+      "premium_per_lot": 16328.0,
+      "settle": 251.2,
+      "strike": 25750.0,
+      "symbol": "NIFTY26D0825750PE",
+      "traded_today": true,
+      "trades": 311163.0,
+      "underlying": 25670.0,
+      "volume": 434970.0
+    }
+  ],
+  "daily_sweep": {
+    "evidence": {
+      "day": {
+        "close": 25670.0,
+        "date": "2026-12-02",
+        "high": 25813.85,
+        "low": 25536.8,
+        "open": 25800.7
+      },
+      "previous_day": {
+        "close": 25893.25,
+        "date": "2026-12-01",
+        "high": 26077.15,
+        "low": 25864.35,
+        "open": 26032.95
+      }
+    },
+    "found": false,
+    "note": "daily candles only; intraday confirmation (BOS/CHoCH, FVG, VWAP) needs intraday data, which these files do not have",
+    "sweeps": []
+  },
+  "date": "2026-12-02",
+  "expiry": "2026-12-08",
+  "future": {
+    "basis": 66.6,
+    "close": 25736.6,
+    "expiry": "2026-12-29",
+    "high": 25929.0,
+    "lot_size": 65.0,
+    "low": 25659.3,
+    "oi": 12039365.0,
+    "oi_change": -72670.0,
+    "open": 25900.0,
+    "settle": 25736.6,
+    "status": "ok",
+    "symbol": "NIFTY26DECFUT",
+    "trades": 36868.0,
+    "underlying": 25670.0,
+    "volume": 55505.0
+  },
+  "generated_for": "NIFTY",
+  "history_gaps": [],
+  "history_sessions": 40,
+  "index": {
+    "close": 25670.0,
+    "date": "2026-12-02",
+    "high": 25813.85,
+    "low": 25536.8,
+    "open": 25800.7
+  },
+  "label": "End-of-day data from NSE's public files. Analysis only: no trades were simulated, because these files have no bid/ask prices.",
+  "missing_fields": [
+    "bid/ask quotes",
+    "implied volatility",
+    "Greeks (delta, gamma, theta, vega)",
+    "intraday candles (1m to 1h)",
+    "intraday futures volume and VWAP"
+  ],
+  "open_interest": {
+    "ce_oi": 155473500.0,
+    "expiry": "2026-12-08",
+    "max_ce_oi_strike": 27000.0,
+    "max_pe_oi_strike": 25000.0,
+    "note": "highest CE OI is often read as resistance and highest PE OI as support; descriptive only",
+    "pcr_oi": 0.679,
+    "pe_oi": 105602900.0
+  },
+  "previous_day": {
+    "close": 25893.25,
+    "date": "2026-12-01",
+    "high": 26077.15,
+    "low": 25864.35,
+    "open": 26032.95
+  },
+  "sources": {
+    "fo": {
+      "sha256": "2db315c6a0e5d5f3a4edcae4d8372d4d457bb083a46c9166f17388f0fbc97848",
+      "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20261202_F_0000.csv.zip"
+    },
+    "index": {
+      "url": "https://nsearchives.nseindia.com/content/indices/ind_close_all_02122026.csv"
+    }
+  },
+  "summary": [
+    "NIFTY closed 25670.00 (-223.25).",
+    "Daily trend: up.",
+    "Daily sweep: none."
+  ],
+  "trades_simulated": 0,
+  "trend": {
+    "close": 25670.0,
+    "detail": "close above EMA20 25161.95; EMA20 rose 438.73 points over 5 sessions",
+    "ema": 25161.95,
+    "ema_change_5d": 438.73,
+    "status": "up"
+  },
+  "underlying_in_fo_file": 25670.0
+}
